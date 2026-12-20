@@ -1,0 +1,639 @@
+{
+ "v": 1,
+ "updated": "2026-12-20",
+ "note": "BeatsbyLonza catalog shared by the web and desktop launchers. Edit this one file to add or change products.",
+ "cats": [
+  {
+   "id": "mpc",
+   "name": "Expansion packs",
+   "color": "#ff4d3d"
+  },
+  {
+   "id": "vst",
+   "name": "Plugins and apps",
+   "color": "#5cc8ff"
+  },
+  {
+   "id": "kit",
+   "name": "Kits and guides",
+   "color": "#3ee08f"
+  },
+  {
+   "id": "more",
+   "name": "Beats and merch",
+   "color": "#ffd23d"
+  },
+  {
+   "id": "soc",
+   "name": "Z4, podcast and socials",
+   "color": "#c78bff"
+  }
+ ],
+ "products": [
+  {
+   "id": "blaip",
+   "n": "BLAIP",
+   "t": "Mastering plugin and app",
+   "c": "vst",
+   "d": "AI-assisted one-button master. Hit BLAIP IT and it dials in tone, glue, width and loudness. 7 outputs (Hip-Hop, R&B, Pop, Lo-Fi, Soften, Mid, High), type a prompt like \"warm trap, punchy 808s\", and export WAV, MP3 or a 3-part SYNC cut. AU, VST3 and standalone on Mac, plus iPhone and iPad.",
+   "pr": "$12",
+   "u": "https://beatsbylonza.com/",
+   "w": "BeatsbyLonza.com",
+   "h": [
+    350,
+    10
+   ],
+   "img": "img/blaip.jpg",
+   "detect": {
+    "plugins": [
+     "BLAIP"
+    ],
+    "apps": [
+     "BLAIP"
+    ]
+   },
+   "latest": ""
+  },
+  {
+   "id": "gpp",
+   "n": "GPP Link",
+   "t": "MPC plugin and DAW plugin",
+   "c": "vst",
+   "d": "Send files between your MPCs and your computer over Wi-Fi. No USB sticks. Send to MPC, Send to Folder or Send to GPP, on Live III, Live II, Key 37, XL, X SE and MPC Sample, plus a plugin for Logic, FL, Ableton and MPC 3.",
+   "pr": "Free",
+   "u": "https://github.com/zay2001-beatsbylonza/GPP-Link",
+   "w": "GitHub (free download)",
+   "h": [
+    200,
+    240
+   ],
+   "img": "img/gpp.jpg",
+   "detect": {
+    "plugins": [
+     "GPP Link",
+     "GPP-Link",
+     "GPPLink"
+    ]
+   },
+   "latest": ""
+  },
+  {
+   "id": "feed",
+   "n": "Feed Me",
+   "t": "Warp synth for MPC",
+   "c": "vst",
+   "d": "A 7-voice, 3-oscillator warp synth that runs right on your MPC. Feed it up to 5 samples and it chops them into a new loop locked to tempo. Mangle mode turns one sample into 16 pad variations, Chop mode cuts it at its hits. Free on MPC; the AU/VST3 desktop version is sold separately.",
+   "pr": "Free on MPC",
+   "u": "https://github.com/zay2001-beatsbylonza/FEED-ME",
+   "w": "GitHub (free download)",
+   "h": [
+    30,
+    50
+   ],
+   "img": "img/feed.jpg",
+   "detect": {
+    "plugins": [
+     "Feed Me",
+     "FEED-ME",
+     "FeedMe"
+    ]
+   },
+   "latest": ""
+  },
+  {
+   "id": "zay",
+   "n": "ZaY-o-Nator",
+   "t": "Meter and visualizer plugin",
+   "c": "vst",
+   "d": "Backlit vintage VU needles, LED peak meters and a glowing spectrum that lights up with your beat. Runs on your MPC screen and in your DAW (VST3/AU, Mac and Windows) with seven faces, including Drums, Master and Synths.",
+   "pr": "Free",
+   "u": "https://github.com/zay2001-beatsbylonza/Zay-o-Nator",
+   "w": "GitHub (free download)",
+   "h": [
+    280,
+    320
+   ],
+   "img": "img/zay.jpg",
+   "detect": {
+    "plugins": [
+     "ZaY-o-Nator",
+     "Zay-o-Nator",
+     "ZayoNator"
+    ]
+   },
+   "latest": ""
+  },
+  {
+   "id": "renn",
+   "n": "Renn Back Mini",
+   "t": "MPC Live III plugin",
+   "c": "vst",
+   "d": "Brings the MPC Renaissance back to life. Plug it into a Live III and it becomes the plugin's pads, buttons, lights and screen, running Lonza OS with an MPC 1000-style workflow.",
+   "pr": "",
+   "u": "https://beatsbylonza.com/",
+   "w": "BeatsbyLonza.com",
+   "h": [
+    170,
+    200
+   ],
+   "img": "img/renn.jpg",
+   "detect": {
+    "plugins": [
+     "Renn Back Mini",
+     "Renn-Back-Mini",
+     "RennBack"
+    ]
+   },
+   "latest": ""
+  },
+  {
+   "id": "choc",
+   "n": "Chocolate Chords",
+   "t": "Chord instrument plugin",
+   "c": "vst",
+   "d": "Press a button, get a chord in your key. Drop in any sound and every pad plays it in tune, NEXT shows the best chord to play next, and you drag chords out as MIDI or audio. VST3, AU and standalone.",
+   "pr": "",
+   "u": "https://beatsbylonza.com/",
+   "w": "BeatsbyLonza.com",
+   "h": [
+    20,
+    355
+   ],
+   "img": "img/choc.jpg",
+   "detect": {
+    "plugins": [
+     "Chocolate Chords",
+     "Chocolate-Chords"
+    ],
+    "apps": [
+     "Chocolate Chords"
+    ]
+   },
+   "latest": ""
+  },
+  {
+   "id": "disp",
+   "n": "ZaY-o-Nator Display",
+   "t": "Display app, Mac and Windows",
+   "c": "vst",
+   "d": "The full-screen ZaY-o-Nator meters for your extra monitor, TV or live stream. Six faces, including a Rack face with every MPC and DAW track at once. Fed by the free plugins.",
+   "pr": "$5",
+   "u": "https://beatsbylonza.gumroad.com/l/lheaij",
+   "w": "Gumroad",
+   "h": [
+    290,
+    250
+   ],
+   "img": "img/disp.jpg",
+   "detect": {
+    "apps": [
+     "ZaY-o-Nator Display",
+     "Zay-o-Nator Display",
+     "ZayoNatorDisplay"
+    ]
+   },
+   "latest": ""
+  },
+  {
+   "id": "hub",
+   "n": "GPP Hub",
+   "t": "Desktop app",
+   "c": "vst",
+   "d": "Every beat from every MPC lands in one Beats Folder. See what came in, move it to any MPC on your network, and push beats straight into the GPP app.",
+   "pr": "Free",
+   "u": "https://github.com/zay2001-beatsbylonza/GPP-Link",
+   "w": "GitHub (free download)",
+   "h": [
+    205,
+    180
+   ],
+   "img": "img/hub.jpg",
+   "detect": {
+    "apps": [
+     "GPP Hub",
+     "GPP-Hub"
+    ]
+   },
+   "latest": ""
+  },
+  {
+   "id": "gppapp",
+   "n": "Get Producers Paid",
+   "t": "iPhone and iPad app",
+   "c": "vst",
+   "d": "Put your beats in front of artists and close the sale on the spot, with licensing contracts signed in the app. Share your store with a link or QR code.",
+   "pr": "",
+   "u": "https://apps.apple.com/us/app/get-producers-paid/id6837367208",
+   "w": "the App Store",
+   "h": [
+    45,
+    20
+   ],
+   "v": "App Store",
+   "img": "img/gppapp.jpg"
+  },
+  {
+   "id": "los",
+   "n": "Lonza OS",
+   "t": "iPad app",
+   "c": "vst",
+   "d": "Lonza OS for iPad, the BeatsbyLonza operating system for making beats. Summary coming from you.",
+   "pr": "",
+   "u": "https://apps.apple.com/us/developer/id6837367210",
+   "w": "your App Store page",
+   "h": [
+    45,
+    10
+   ]
+  },
+  {
+   "id": "s2400",
+   "n": "S2400 3-Piece",
+   "t": "MPC expansion",
+   "c": "mpc",
+   "d": "Vintage soul drums meets modern punch. 13 drum kits run through the S2400 in 12-bit and 16-bit, plus build-your-own.",
+   "pr": "$21",
+   "u": "https://beatsbylonza.gumroad.com/l/nwmndj",
+   "w": "Gumroad",
+   "h": [
+    15,
+    40
+   ],
+   "img": "img/s2400.jpg",
+   "detect": {
+    "exp": [
+     "S2400 3-Piece",
+     "S2400"
+    ]
+   },
+   "latest": ""
+  },
+  {
+   "id": "wmb",
+   "n": "Wanna Make Beats",
+   "t": "MPC expansion, all MPCs",
+   "c": "mpc",
+   "d": "Drums, melodies, textures and one-shots to get you making beats fast. Hip-hop, R&B, trap and soul.",
+   "pr": "$20",
+   "u": "https://beatsbylonza.gumroad.com/l/gtewck",
+   "w": "Gumroad",
+   "h": [
+    210,
+    190
+   ],
+   "img": "img/wmb.jpg",
+   "detect": {
+    "exp": [
+     "Wanna Make Beats",
+     "I Wanna Make Beats"
+    ]
+   },
+   "latest": ""
+  },
+  {
+   "id": "wmbxl",
+   "n": "Wanna Make Beats XL",
+   "t": "MPC expansion, MPC XL",
+   "c": "mpc",
+   "d": "The I Wanna Make Beats pack built for the MPC XL. Drums, melodies, textures and one-shots.",
+   "pr": "$20",
+   "u": "https://beatsbylonza.gumroad.com/l/rpmbum",
+   "w": "Gumroad",
+   "h": [
+    220,
+    260
+   ],
+   "img": "img/wmbxl.jpg",
+   "detect": {
+    "exp": [
+     "Wanna Make Beats XL",
+     "I Wanna Make Beats XL"
+    ]
+   },
+   "latest": ""
+  },
+  {
+   "id": "wmbl3",
+   "n": "Wanna Make Beats Live 3",
+   "t": "MPC expansion, MPC Live III",
+   "c": "mpc",
+   "d": "The I Wanna Make Beats pack built for the MPC Live III. Starter-friendly and ready to flip.",
+   "pr": "$20",
+   "u": "https://beatsbylonza.gumroad.com/l/exthfg",
+   "w": "Gumroad",
+   "h": [
+    190,
+    230
+   ],
+   "img": "img/wmbl3.jpg",
+   "detect": {
+    "exp": [
+     "Wanna Make Beats Live 3",
+     "I Wanna Make Beats Live 3",
+     "Wanna Make Beats Live III"
+    ]
+   },
+   "latest": ""
+  },
+  {
+   "id": "wmbx",
+   "n": "Wanna Make Beats X",
+   "t": "MPC expansion, MPC X",
+   "c": "mpc",
+   "d": "The I Wanna Make Beats pack built for the MPC X. Drums, melodies, textures and one-shots.",
+   "pr": "$20",
+   "u": "https://beatsbylonza.gumroad.com/l/qwfccq",
+   "w": "Gumroad",
+   "h": [
+    240,
+    200
+   ],
+   "img": "img/wmbx.jpg",
+   "detect": {
+    "exp": [
+     "Wanna Make Beats X",
+     "I Wanna Make Beats X"
+    ]
+   },
+   "latest": ""
+  },
+  {
+   "id": "j16",
+   "n": "Just Need 16",
+   "t": "MPC expansion, MPC Sample",
+   "c": "mpc",
+   "d": "16 fully custom drum kits made for MPC Sample, each mapped cleanly across 16 pads. Kicks, snares, hats, percussion and FX.",
+   "pr": "$20",
+   "u": "https://beatsbylonza.gumroad.com/l/icqur",
+   "w": "Gumroad",
+   "h": [
+    0,
+    30
+   ],
+   "img": "img/j16.jpg",
+   "detect": {
+    "exp": [
+     "Just Need 16"
+    ]
+   },
+   "latest": ""
+  },
+  {
+   "id": "budget",
+   "n": "Budget Essentials",
+   "t": "Expansion",
+   "c": "mpc",
+   "d": "Clean drums, usable melodies and no-nonsense textures. A lightweight kit for quick beatmaking.",
+   "pr": "$7.99",
+   "u": "https://beatsbylonza.gumroad.com/l/mwtzpk",
+   "w": "Gumroad",
+   "h": [
+    140,
+    170
+   ],
+   "img": "img/budget.jpg",
+   "detect": {
+    "exp": [
+     "Budget Essentials"
+    ]
+   },
+   "latest": ""
+  },
+  {
+   "id": "abl",
+   "n": "Wanna Make Beats for Ableton",
+   "t": "Expansion pack, Ableton Live and Move",
+   "c": "mpc",
+   "d": "The I Wanna Make Beats expansion pack for Ableton: 16 custom drum kits as WAV folders. Load into a Drum Rack in Live or straight onto Move.",
+   "pr": "$25",
+   "u": "https://beatsbylonza.gumroad.com/l/fpimy",
+   "w": "Gumroad",
+   "h": [
+    60,
+    90
+   ],
+   "img": "img/abl.jpg"
+  },
+  {
+   "id": "ptk4",
+   "n": "Producer Tool Kit Unit 4",
+   "t": "Guide, Fall 2026",
+   "c": "kit",
+   "d": "The iPad music apps Lonza uses, plus tips on self-care and content production.",
+   "pr": "Free",
+   "u": "https://beatsbylonza.gumroad.com/l/keslqeg",
+   "w": "Gumroad",
+   "h": [
+    100,
+    150
+   ],
+   "img": "img/ptk4.jpg"
+  },
+  {
+   "id": "eco",
+   "n": "The Ecosystem",
+   "t": "Make, Polish, Send, Hub, Sell",
+   "c": "more",
+   "d": "How every BeatsbyLonza tool hands off to the next: make it on the MPC, polish it with BLAIP, send it with GPP Link, and sell it in Get Producers Paid.",
+   "pr": "",
+   "u": "https://launcher.beatsbylonza.com/ecosystem/",
+   "w": "the ecosystem page",
+   "h": [
+    215,
+    330
+   ],
+   "v": "Explore"
+  },
+  {
+   "id": "beats",
+   "n": "Beat Store",
+   "t": "Beats to lease",
+   "c": "more",
+   "d": "Over 180 BeatsbyLonza beats, including Beats for YouTubers.",
+   "pr": "",
+   "u": "https://beatsbylonza.com/index.php/store/",
+   "w": "BeatsbyLonza.com",
+   "h": [
+    330,
+    290
+   ],
+   "v": "Browse"
+  },
+  {
+   "id": "merch",
+   "n": "Merch",
+   "t": "Hoodies and gear",
+   "c": "more",
+   "d": "BeatsbyLonza hoodies and accessories.",
+   "pr": "",
+   "u": "https://gurumerch.creator-spring.com/",
+   "w": "the merch store",
+   "h": [
+    25,
+    0
+   ],
+   "v": "Shop"
+  },
+  {
+   "id": "freekit",
+   "n": "Free Producer Kit",
+   "t": "Free download",
+   "c": "kit",
+   "d": "A free BeatsbyLonza producer kit, straight from the website.",
+   "pr": "Free",
+   "u": "https://onedrive.live.com/?authkey=%21AMl%2Dc6T2a7T9bfw&id=DA591459A6782F0%2113394&cid=0DA591459A6782F0",
+   "w": "the free download",
+   "h": [
+    120,
+    160
+   ]
+  },
+  {
+   "id": "z4",
+   "n": "Z4",
+   "t": "Stream platform",
+   "c": "soc",
+   "d": "The BeatsbyLonza stream platform. Not out yet, coming soon.",
+   "pr": "",
+   "u": "",
+   "w": "",
+   "h": [
+    265,
+    215
+   ],
+   "v": "Coming soon",
+   "soon": true
+  },
+  {
+   "id": "pod",
+   "n": "Grind 3/29 Podcast",
+   "t": "Podcast by Lonza",
+   "c": "soc",
+   "d": "The Grind 3/29 podcast by Lonza. Conversations and interviews about the grind, purpose and making music.",
+   "pr": "",
+   "u": "https://open.spotify.com/show/3aJze2O9J15Dyu0SDBzAjh",
+   "w": "Spotify",
+   "h": [
+    300,
+    260
+   ],
+   "v": "Spotify",
+   "alt": [
+    [
+     "Apple Podcasts",
+     "https://podcasts.apple.com/us/podcast/grind-3-29-by-lonza-podcast/id1629026183"
+    ],
+    [
+     "YouTube",
+     "https://www.youtube.com/@BeatsbyLonza"
+    ]
+   ],
+   "img": "img/pod.jpg"
+  },
+  {
+   "id": "yt",
+   "n": "YouTube",
+   "t": "Watch",
+   "c": "soc",
+   "d": "Beat breakdowns, MPC sessions and product walkthroughs.",
+   "pr": "",
+   "u": "https://www.youtube.com/@BeatsbyLonza",
+   "w": "YouTube",
+   "h": [
+    0,
+    350
+   ],
+   "v": "Watch"
+  },
+  {
+   "id": "ig",
+   "n": "Instagram",
+   "t": "Follow",
+   "c": "soc",
+   "d": "@BeatsbyLonza on Instagram.",
+   "pr": "",
+   "u": "https://www.instagram.com/BeatsbyLonza",
+   "w": "Instagram",
+   "h": [
+    320,
+    30
+   ],
+   "v": "Follow"
+  },
+  {
+   "id": "x",
+   "n": "X / Twitter",
+   "t": "Follow",
+   "c": "soc",
+   "d": "@beatsbyLonza on X.",
+   "pr": "",
+   "u": "https://www.twitter.com/beatsbyLonza",
+   "w": "X",
+   "h": [
+    210,
+    230
+   ],
+   "v": "Follow"
+  },
+  {
+   "id": "fb",
+   "n": "Facebook",
+   "t": "Follow",
+   "c": "soc",
+   "d": "DJ Zay Smooth on Facebook.",
+   "pr": "",
+   "u": "https://www.facebook.com/DjZaySmooth",
+   "w": "Facebook",
+   "h": [
+    225,
+    245
+   ],
+   "v": "Follow"
+  },
+  {
+   "id": "tt",
+   "n": "TikTok",
+   "t": "Follow",
+   "c": "soc",
+   "d": "@beatsbylonza on TikTok.",
+   "pr": "",
+   "u": "https://www.tiktok.com/@beatsbylonza",
+   "w": "TikTok",
+   "h": [
+    0,
+    0
+   ],
+   "v": "Follow"
+  },
+  {
+   "id": "dc",
+   "n": "Discord",
+   "t": "Join the community",
+   "c": "soc",
+   "d": "The BeatsbyLonza Discord community.",
+   "pr": "",
+   "u": "https://discord.gg/g7AeFZ8HC",
+   "w": "Discord",
+   "h": [
+    0,
+    0
+   ],
+   "v": "Join"
+  },
+  {
+   "id": "pat",
+   "n": "Patreon",
+   "t": "Join",
+   "c": "soc",
+   "d": "Grind329 by Lonza on Patreon. Support the work and get extras.",
+   "pr": "",
+   "u": "https://www.patreon.com/Grind329byLonza805",
+   "w": "Patreon",
+   "h": [
+    10,
+    30
+   ],
+   "v": "Join"
+  }
+ ]
+}
