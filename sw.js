@@ -1,5 +1,5 @@
 // Keeps the launcher working offline. Pages are fetched fresh when online; images come from cache.
-const CACHE = "bbl-launcher-v1";
+const CACHE = "bbl-launcher-v2";
 const CORE = ["./", "index.html", "manifest.webmanifest", "icons/icon-192.png"];
 self.addEventListener("install", e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(CORE))); self.skipWaiting(); });
 self.addEventListener("activate", e => {
