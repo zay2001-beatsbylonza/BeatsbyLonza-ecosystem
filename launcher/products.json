@@ -274,14 +274,16 @@
    "n": "Lonza OS",
    "t": "iPad app",
    "c": "vst",
-   "d": "Lonza OS for iPad, the BeatsbyLonza operating system for making beats. Summary coming from you.",
+   "d": "Lonza OS for iPad, the BeatsbyLonza operating system for making beats. Coming soon.",
    "pr": "",
-   "u": "https://apps.apple.com/us/developer/id6837367210",
-   "w": "your App Store page",
+   "u": "",
+   "w": "",
    "h": [
     45,
     10
-   ]
+   ],
+   "v": "Coming soon",
+   "soon": true
   },
   {
    "id": "s2400",
