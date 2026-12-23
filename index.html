@@ -176,6 +176,7 @@ main{overflow-y:auto;padding:20px max(16px,2vw) 40px}
 {
 const P=[
  {id:"blaip",n:"BLAIP",t:"Mastering plugin and app",c:"vst",d:"AI-assisted one-button master. Hit BLAIP IT and it dials in tone, glue, width and loudness. 7 outputs (Hip-Hop, R&B, Pop, Lo-Fi, Soften, Mid, High), type a prompt like \"warm trap, punchy 808s\", and export WAV, MP3 or a 3-part SYNC cut. AU, VST3 and standalone on Mac, plus iPhone and iPad.",pr:"$12",u:"https://beatsbylonza.com/",w:"BeatsbyLonza.com",i:true,h:[350,10]},
+ {id:"nsrtin",n:"NSRTIN",t:"Sampling workstation: Mac app, VST3/AU, MPC plugin",c:"vst",d:"A sampling keyboard workstation inspired by the classic 90s sampling keyboards, rebuilt for today's Mac, your DAW and your MPC. Sample, chop, sequence and play it from your keyboard. Mac app, VST3/AU and MPC plugin.",pr:"$29.99",u:"https://beatsbylonza.gumroad.com/l/nsrtin",w:"Gumroad",i:false,h:[30,200]},
  {id:"gpp",n:"GPP Link",t:"MPC plugin and DAW plugin",c:"vst",d:"Send files between your MPCs and your computer over Wi-Fi. No USB sticks. Send to MPC, Send to Folder or Send to GPP, on Live III, Live II, Key 37, XL, X SE and MPC Sample, plus a plugin for Logic, FL, Ableton and MPC 3.",pr:"Free",u:"https://github.com/zay2001-beatsbylonza/GPP-Link",w:"GitHub (free download)",i:false,h:[200,240]},
  {id:"feed",n:"Feed Me",t:"Warp synth for MPC",c:"vst",d:"A 7-voice, 3-oscillator warp synth that runs right on your MPC. Feed it up to 5 samples and it chops them into a new loop locked to tempo. Mangle mode turns one sample into 16 pad variations, Chop mode cuts it at its hits. Free on MPC; the AU/VST3 desktop version is sold separately.",pr:"Free on MPC",u:"https://github.com/zay2001-beatsbylonza/FEED-ME",w:"GitHub (free download)",i:true,h:[30,50]},
  {id:"zay",n:"ZaY-o-Nator",t:"Meter and visualizer plugin",c:"vst",d:"Backlit vintage VU needles, LED peak meters and a glowing spectrum that lights up with your beat. Runs on your MPC screen and in your DAW (VST3/AU, Mac and Windows) with seven faces, including Drums, Master and Synths.",pr:"Free",u:"https://github.com/zay2001-beatsbylonza/Zay-o-Nator",w:"GitHub (free download)",i:false,h:[280,320]},
@@ -211,7 +212,7 @@ const P=[
 const CATS=[["mpc","Expansion packs","#ff4d3d"],["vst","Plugins and apps","#5cc8ff"],["kit","Kits and guides","#3ee08f"],["more","Beats and merch","#ffd23d"],["soc","Z4, podcast and socials","#c78bff"]];
 const COL=Object.fromEntries(CATS.map(c=>[c[0],c[2]]));
 let mode=(window.claude?.hot?.data||{}).mode||"arc";
-const IMG=Object.fromEntries("blaip feed gpp zay renn hub choc s2400 budget wmb wmbxl wmbl3 wmbx j16 ptk4 abl gppapp disp pod".split(" ").map(k=>[k,1]));
+const IMG=Object.fromEntries("blaip nsrtin feed gpp zay renn hub choc s2400 budget wmb wmbxl wmbl3 wmbx j16 ptk4 abl gppapp disp pod".split(" ").map(k=>[k,1]));
 const LIB=[["all","All products"]];
 // Web edition: a browser cannot see what is installed, so every product shows where to get it.
 const UPD={};

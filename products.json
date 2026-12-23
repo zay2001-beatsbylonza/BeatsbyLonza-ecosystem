@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-20",
+ "updated": "2026-12-23",
  "note": "BeatsbyLonza catalog shared by the web and desktop launchers. Edit this one file to add or change products.",
  "cats": [
   {
@@ -50,6 +50,33 @@
     ],
     "apps": [
      "BLAIP"
+    ]
+   },
+   "latest": ""
+  },
+  {
+   "id": "nsrtin",
+   "n": "NSRTIN",
+   "t": "Sampling workstation: Mac app, VST3/AU, MPC plugin",
+   "c": "vst",
+   "d": "A sampling keyboard workstation inspired by the classic 90s sampling keyboards, rebuilt for today's Mac, your DAW and your MPC. Sample, chop, sequence and play it from your keyboard. Mac app, VST3/AU and MPC plugin.",
+   "pr": "$29.99",
+   "u": "https://beatsbylonza.gumroad.com/l/nsrtin",
+   "w": "Gumroad",
+   "h": [
+    30,
+    200
+   ],
+   "img": "img/nsrtin.jpg",
+   "detect": {
+    "plugins": [
+     "NSRTIN"
+    ],
+    "apps": [
+     "NSRTIN"
+    ],
+    "mpc": [
+     "BeatsbyLonza - VST - NSRTIN"
     ]
    },
    "latest": ""
