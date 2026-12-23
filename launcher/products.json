@@ -33,12 +33,12 @@
   {
    "id": "blaip",
    "n": "BLAIP",
-   "t": "Mastering plugin and app",
+   "t": "Mastering plugin and app: Mac AU, VST3, app",
    "c": "vst",
    "d": "AI-assisted one-button master. Hit BLAIP IT and it dials in tone, glue, width and loudness. 7 outputs (Hip-Hop, R&B, Pop, Lo-Fi, Soften, Mid, High), type a prompt like \"warm trap, punchy 808s\", and export WAV, MP3 or a 3-part SYNC cut. AU, VST3 and standalone on Mac, plus iPhone and iPad.",
-   "pr": "$12",
-   "u": "https://beatsbylonza.com/",
-   "w": "BeatsbyLonza.com",
+   "pr": "$29",
+   "u": "https://beatsbylonza.gumroad.com/l/bvuhx",
+   "w": "Gumroad",
    "h": [
     350,
     10
@@ -84,12 +84,12 @@
   {
    "id": "gpp",
    "n": "GPP Link",
-   "t": "MPC plugin and DAW plugin",
+   "t": "MPC file transfer plugin: Mac and PC",
    "c": "vst",
-   "d": "Send files between your MPCs and your computer over Wi-Fi. No USB sticks. Send to MPC, Send to Folder or Send to GPP, on Live III, Live II, Key 37, XL, X SE and MPC Sample, plus a plugin for Logic, FL, Ableton and MPC 3.",
-   "pr": "Free",
-   "u": "https://github.com/zay2001-beatsbylonza/GPP-Link",
-   "w": "GitHub (free download)",
+   "d": "Send beats between your MPCs and your computer over Wi-Fi, and preview them on a cassette deck right on the MPC screen. No USB sticks. Comes with GPP Hub for Mac or Windows 10/11, on Live III, Live II, Key 37, XL, X SE and MPC Sample.",
+   "pr": "$25",
+   "u": "https://beatsbylonza.gumroad.com/l/dtvwjm",
+   "w": "Gumroad",
    "h": [
     200,
     240
@@ -132,12 +132,12 @@
   {
    "id": "zay",
    "n": "ZaY-o-Nator",
-   "t": "Meter and visualizer plugin",
+   "t": "VU and spectrum meter for MPC and DAW",
    "c": "vst",
    "d": "Backlit vintage VU needles, LED peak meters and a glowing spectrum that lights up with your beat. Runs on your MPC screen and in your DAW (VST3/AU, Mac and Windows) with seven faces, including Drums, Master and Synths.",
-   "pr": "Free",
-   "u": "https://github.com/zay2001-beatsbylonza/Zay-o-Nator",
-   "w": "GitHub (free download)",
+   "pr": "$15",
+   "u": "https://beatsbylonza.gumroad.com/l/rnjzq",
+   "w": "Gumroad",
    "h": [
     280,
     320
@@ -160,8 +160,8 @@
    "c": "vst",
    "d": "Brings the MPC Renaissance back to life. Plug it into a Live III and it becomes the plugin's pads, buttons, lights and screen, running Lonza OS with an MPC 1000-style workflow.",
    "pr": "",
-   "u": "https://beatsbylonza.com/",
-   "w": "BeatsbyLonza.com",
+   "u": "",
+   "w": "",
    "h": [
     170,
     200
@@ -172,17 +172,19 @@
      "BeatsbyLonza - VST - Renn Link"
     ]
    },
-   "latest": ""
+   "latest": "",
+   "v": "Coming soon",
+   "soon": true
   },
   {
    "id": "choc",
    "n": "Chocolate Chords",
-   "t": "Chord instrument plugin",
+   "t": "Chord instrument plugin: Mac and Windows",
    "c": "vst",
-   "d": "Press a button, get a chord in your key. Drop in any sound and every pad plays it in tune, NEXT shows the best chord to play next, and you drag chords out as MIDI or audio. VST3, AU and standalone.",
-   "pr": "",
-   "u": "https://beatsbylonza.com/",
-   "w": "BeatsbyLonza.com",
+   "d": "Press a button, get a chord in your key. Drop in any sound and every pad plays it in tune, NEXT shows the best chord to play next, and you drag chords out as MIDI or audio. VST3, AU and standalone on Mac, VST3 and standalone on Windows, plus the full PDF guide.",
+   "pr": "$25",
+   "u": "https://beatsbylonza.gumroad.com/l/hwfin",
+   "w": "Gumroad",
    "h": [
     20,
     355
@@ -227,9 +229,9 @@
    "t": "Desktop app",
    "c": "vst",
    "d": "Every beat from every MPC lands in one Beats Folder. See what came in, move it to any MPC on your network, and push beats straight into the GPP app.",
-   "pr": "Free",
-   "u": "https://github.com/zay2001-beatsbylonza/GPP-Link",
-   "w": "GitHub (free download)",
+   "pr": "With GPP Link",
+   "u": "https://beatsbylonza.gumroad.com/l/dtvwjm",
+   "w": "Gumroad (comes with GPP Link)",
    "h": [
     205,
     180
