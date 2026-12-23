@@ -108,7 +108,7 @@
   {
    "id": "feed",
    "n": "Feed Me for MPC",
-   "t": "Warp synth for standalone MPC, free",
+   "t": "Warp synth for standalone MPC",
    "c": "vst",
    "d": "A 7-voice, 3-oscillator warp synth that runs right on your MPC. Feed it up to 5 samples and it chops them into a new loop locked to tempo. Mangle mode turns one sample into 16 pad variations, Chop mode cuts it at its hits. Free in the Open MPC Plugin Manager. Making beats in a DAW? Get Feed Me for Mac.",
    "pr": "Free on MPC",
@@ -548,7 +548,7 @@
   {
    "id": "freekit",
    "n": "Free Producer Kit",
-   "t": "Free download",
+   "t": "Producer kit download",
    "c": "kit",
    "d": "A free BeatsbyLonza producer kit, straight from the website.",
    "pr": "Free",
