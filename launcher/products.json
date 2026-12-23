@@ -259,7 +259,13 @@
     20
    ],
    "v": "App Store",
-   "img": "img/gppapp.jpg"
+   "img": "img/gppapp.jpg",
+   "alt": [
+    [
+     "Open web app",
+     "https://app.beatsbylonza.com"
+    ]
+   ]
   },
   {
    "id": "los",
