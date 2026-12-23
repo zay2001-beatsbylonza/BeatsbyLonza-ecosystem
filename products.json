@@ -107,10 +107,10 @@
   },
   {
    "id": "feed",
-   "n": "Feed Me",
-   "t": "Warp synth for MPC",
+   "n": "Feed Me for MPC",
+   "t": "Warp synth for standalone MPC, free",
    "c": "vst",
-   "d": "A 7-voice, 3-oscillator warp synth that runs right on your MPC. Feed it up to 5 samples and it chops them into a new loop locked to tempo. Mangle mode turns one sample into 16 pad variations, Chop mode cuts it at its hits. Free on MPC; the AU/VST3 desktop version is sold separately.",
+   "d": "A 7-voice, 3-oscillator warp synth that runs right on your MPC. Feed it up to 5 samples and it chops them into a new loop locked to tempo. Mangle mode turns one sample into 16 pad variations, Chop mode cuts it at its hits. Free in the Open MPC Plugin Manager. Making beats in a DAW? Get Feed Me for Mac.",
    "pr": "Free on MPC",
    "u": "https://github.com/zay2001-beatsbylonza/FEED-ME",
    "w": "GitHub (free download)",
@@ -122,8 +122,29 @@
    "detect": {
     "mpc": [
      "BeatsbyLonza - VST - FEED ME"
-    ],
+    ]
+   },
+   "latest": ""
+  },
+  {
+   "id": "feeddaw",
+   "n": "Feed Me for Mac",
+   "t": "Warp synth: AU, VST3 and app for Mac",
+   "c": "vst",
+   "d": "Feed it samples and it warps, mangles and chops them, always locked to your project tempo. A 7-voice, 3-oscillator synth with Synth, Mangle, Chop and Loop Play modes, 16 MPC-style pads, and Save Chops to WAV. AU, VST3 and standalone app for Apple Silicon Macs.",
+   "pr": "$29",
+   "u": "https://beatsbylonza.gumroad.com/l/kxyku",
+   "w": "Gumroad",
+   "h": [
+    30,
+    50
+   ],
+   "img": "img/feeddaw.jpg",
+   "detect": {
     "plugins": [
+     "FEED ME"
+    ],
+    "apps": [
      "FEED ME"
     ]
    },
