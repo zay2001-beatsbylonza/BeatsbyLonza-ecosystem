@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-20",
+ "updated": "2026-12-23",
  "note": "BeatsbyLonza catalog shared by the web and desktop launchers. Edit this one file to add or change products.",
  "cats": [
   {
@@ -55,6 +55,33 @@
    "latest": ""
   },
   {
+   "id": "nsrtin",
+   "n": "NSRTIN",
+   "t": "Sampling workstation: Mac app, VST3/AU, MPC plugin",
+   "c": "vst",
+   "d": "A sampling keyboard workstation inspired by the classic 90s sampling keyboards, rebuilt for today's Mac, your DAW and your MPC. Sample, chop, sequence and play it from your keyboard. Mac app, VST3/AU and MPC plugin.",
+   "pr": "$29.99",
+   "u": "https://beatsbylonza.gumroad.com/l/nsrtin",
+   "w": "Gumroad",
+   "h": [
+    30,
+    200
+   ],
+   "img": "img/nsrtin.jpg",
+   "detect": {
+    "plugins": [
+     "NSRTIN"
+    ],
+    "apps": [
+     "NSRTIN"
+    ],
+    "mpc": [
+     "BeatsbyLonza - VST - NSRTIN"
+    ]
+   },
+   "latest": ""
+  },
+  {
    "id": "gpp",
    "n": "GPP Link",
    "t": "MPC plugin and DAW plugin",
@@ -70,9 +97,10 @@
    "img": "img/gpp.jpg",
    "detect": {
     "plugins": [
-     "GPP Link",
-     "GPP-Link",
-     "GPPLink"
+     "GPP-Link"
+    ],
+    "mpc": [
+     "BeatsbyLonza - VST - GPP Link"
     ]
    },
    "latest": ""
@@ -92,10 +120,11 @@
    ],
    "img": "img/feed.jpg",
    "detect": {
+    "mpc": [
+     "BeatsbyLonza - VST - FEED ME"
+    ],
     "plugins": [
-     "Feed Me",
-     "FEED-ME",
-     "FeedMe"
+     "FEED ME"
     ]
    },
    "latest": ""
@@ -116,9 +145,10 @@
    "img": "img/zay.jpg",
    "detect": {
     "plugins": [
-     "ZaY-o-Nator",
-     "Zay-o-Nator",
-     "ZayoNator"
+     "ZaY-o-Nator"
+    ],
+    "mpc": [
+     "BeatsbyLonza - VST - ZaY-o-Nator"
     ]
    },
    "latest": ""
@@ -138,10 +168,8 @@
    ],
    "img": "img/renn.jpg",
    "detect": {
-    "plugins": [
-     "Renn Back Mini",
-     "Renn-Back-Mini",
-     "RennBack"
+    "mpc": [
+     "BeatsbyLonza - VST - Renn Link"
     ]
    },
    "latest": ""
@@ -162,8 +190,7 @@
    "img": "img/choc.jpg",
    "detect": {
     "plugins": [
-     "Chocolate Chords",
-     "Chocolate-Chords"
+     "Chocolate Chords"
     ],
     "apps": [
      "Chocolate Chords"
@@ -186,10 +213,10 @@
    ],
    "img": "img/disp.jpg",
    "detect": {
-    "apps": [
-     "ZaY-o-Nator Display",
-     "Zay-o-Nator Display",
-     "ZayoNatorDisplay"
+    "files": [
+     "zayonator-display-apple-silicon",
+     "zayonator-display-intel",
+     "zayonator-display"
     ]
    },
    "latest": ""
@@ -209,9 +236,11 @@
    ],
    "img": "img/hub.jpg",
    "detect": {
-    "apps": [
-     "GPP Hub",
-     "GPP-Hub"
+    "files": [
+     "gpp-link-hub-apple-silicon",
+     "gpp-link-hub-intel",
+     "gpp-link-hub",
+     "gpp-link-hub-arm64"
     ]
    },
    "latest": ""
@@ -262,8 +291,9 @@
    "img": "img/s2400.jpg",
    "detect": {
     "exp": [
-     "S2400 3-Piece",
-     "S2400"
+     "BeatsbyLonza S2400 3PIECE MPC EXPANSION",
+     "S2400 3PIECE",
+     "S2400 3-Piece"
     ]
    },
    "latest": ""
@@ -284,8 +314,8 @@
    "img": "img/wmb.jpg",
    "detect": {
     "exp": [
-     "Wanna Make Beats",
-     "I Wanna Make Beats"
+     "Wanna Make Beats Expansion-MPC ALL",
+     "Wanna Make Beats"
     ]
    },
    "latest": ""
@@ -306,8 +336,9 @@
    "img": "img/wmbxl.jpg",
    "detect": {
     "exp": [
-     "Wanna Make Beats XL",
-     "I Wanna Make Beats XL"
+     "Wanna Make Beats MPC XL Expansion",
+     "Wanna Make Beats MPC XL",
+     "Wanna Make Beats XL"
     ]
    },
    "latest": ""
@@ -328,9 +359,8 @@
    "img": "img/wmbl3.jpg",
    "detect": {
     "exp": [
-     "Wanna Make Beats Live 3",
-     "I Wanna Make Beats Live 3",
-     "Wanna Make Beats Live III"
+     "Wanna Make Beats-MPC Live 3",
+     "Wanna Make Beats Live 3"
     ]
    },
    "latest": ""
@@ -351,8 +381,8 @@
    "img": "img/wmbx.jpg",
    "detect": {
     "exp": [
-     "Wanna Make Beats X",
-     "I Wanna Make Beats X"
+     "Wanna Make Beats-MPC X Edition",
+     "Wanna Make Beats MPC X"
     ]
    },
    "latest": ""
@@ -373,6 +403,8 @@
    "img": "img/j16.jpg",
    "detect": {
     "exp": [
+     "MPC SAMPLE- I WANNA MAKE BEATS- JUST NEED 16",
+     "I WANNA MAKE BEATS- JUST NEED 16",
      "Just Need 16"
     ]
    },
@@ -394,6 +426,7 @@
    "img": "img/budget.jpg",
    "detect": {
     "exp": [
+     "BeatsbyLonza Budget Essentials",
      "Budget Essentials"
     ]
    },
@@ -412,7 +445,14 @@
     60,
     90
    ],
-   "img": "img/abl.jpg"
+   "img": "img/abl.jpg",
+   "detect": {
+    "exp": [
+     "I wanna Make Beats for Ableton - Beatsbylonza",
+     "Wanna Make Beats for Ableton"
+    ]
+   },
+   "latest": ""
   },
   {
    "id": "ptk4",
@@ -436,8 +476,8 @@
    "c": "more",
    "d": "How every BeatsbyLonza tool hands off to the next: make it on the MPC, polish it with BLAIP, send it with GPP Link, and sell it in Get Producers Paid.",
    "pr": "",
-   "u": "https://app.beatsbylonza.com",
-   "w": "app.beatsbylonza.com",
+   "u": "https://launcher.beatsbylonza.com/ecosystem/",
+   "w": "the ecosystem page",
    "h": [
     215,
     330
