@@ -270,6 +270,8 @@ function nav(){
 }
 function grid(){
   const L=list();
+  $("feat").style.display=L.length?"":"none";
+  if(L.length&&!L.some(p=>p.id===selId)){selId=L[0].id;if(location.hash&&location.hash!=="#"+selId)try{history.replaceState(null,"","#"+selId)}catch{}setTimeout(feat);}
   $("gtitle").textContent=(LIB.find(x=>x[0]===view)||CATS.find(x=>x[0]===view))[1];
   $("gcount").textContent=L.length+(L.length===1?" item":" items");
   $("grid").innerHTML=L.length?L.map(p=>{const [k,l]=state(p);return `<article class="card" style="--r:${COL[p.c]}" data-id="${p.id}" aria-current="${p.id===selId}" tabindex="0" aria-label="${esc(p.n)}, ${esc(l)}"><div class="art">${IMG[p.id]?`<img src="img/${p.id}.jpg" alt="" loading="lazy"${p.id==="gppapp"||p.id==="hub"?' style="object-position:50% 8%"':""}>`:art(p)}<i class="dotc" style="background:${{in:"var(--ok)",up:"var(--up)",no:"var(--acc)",web:"#fff",soon:"#888"}[k]}"></i><div class="peek">${esc(p.d)}</div></div><div class="cb"><b>${esc(p.n)}</b><small>${esc(p.t)}${xpr(p,l)?" · "+esc(xpr(p,l)):""}</small><div class="row"><span class="pill s-${k}">${esc(l)}</span>${btn(p,1)}</div></div></article>`}).join(""):`<p class="empty">Nothing here${q?" for that search":""}.</p>`;
